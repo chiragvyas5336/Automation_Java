@@ -1,4 +1,4 @@
-// Write a Java program that demonstrates method chaining by returning the current object (this) from methods and calling multiple methods in a single chain.
+// Write a Java program that demonstrates method chaining by creating a class where each method returns the same object using the this keyword, allowing multiple methods to be called in a single line.
 
 public class DemonstrateMethodChaining {
     static class Student {
@@ -21,9 +21,6 @@ public class DemonstrateMethodChaining {
     }
 
     public static void main(String[] args) {
-        new Student()
-                .setName("Alice")
-                .setAge(21)
-                .display();
+        new Student().setName("Alice").setAge(21).display();
     }
 }

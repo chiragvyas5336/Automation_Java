@@ -1,4 +1,4 @@
-// Write a Java program that demonstrates method overloading by defining add() methods to add integers and doubles. Call both overloaded methods from main and print the results.
+// Method Overloading to Add Integers and Doubles
 
 public class MethodOverloadingtoAddIntegersandDoubles {
     static int add(int a, int b) {

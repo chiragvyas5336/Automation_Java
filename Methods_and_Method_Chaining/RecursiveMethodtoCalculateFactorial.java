@@ -1,4 +1,4 @@
-// Write a Java program that calculates the factorial of a given number using a recursive method and prints the result to the console.
+// Write a Java program that creates a recursive method named factorial which calls itself to calculate the factorial of a given number. Print the result to the console.
 
 public class RecursiveMethodtoCalculateFactorial {
     static long factorial(int n) {

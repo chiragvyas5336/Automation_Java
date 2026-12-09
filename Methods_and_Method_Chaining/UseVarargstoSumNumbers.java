@@ -1,4 +1,4 @@
-// Write a Java program that uses a method with varargs (variable-length arguments) to sum any number of integer arguments and prints the results.
+// Write a Java program that creates a method using varargs that accepts any number of integer arguments and returns their total sum. Call the method with different numbers of arguments and print the results.
 
 public class UseVarargstoSumNumbers {
     static int sum(int... numbers) {
